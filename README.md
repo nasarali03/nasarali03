@@ -17,7 +17,7 @@
 <a href="https://fb.com/https://www.facebook.com/profile.php?id=100022566019622" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/profile.php?id=100022566019622" height="30" width="40" /></a>
 <a href="https://instagram.com/nasar_ali_15/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nasar_ali_15/" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/nasarali1805" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="nasarali1805" height="30" width="40" /></a>
-</p>>
+</p>
 
 <table align="center"><tr><td valign="top" width="25%">
 
