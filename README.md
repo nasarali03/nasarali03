@@ -1,69 +1,32 @@
-<h1 align="center">Hi 👋, I'm Nasar Ali</h1>
-<h3 align="center">A passionate Engineer</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Nasar Ali, Backend and AI Engineer, Islamabad, Pakistan">
+</picture>
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+I build backends in Python and Django: multi-tenant APIs, background processing, real-time features and LLM-powered services. I work as a Backend Developer at Forbmax and hold a BS in Computer Science from NUTECH, where my capstone won the gold medal.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ashutosh-pmishra&label=Profile%20views&color=0e75b6&style=flat" alt="ashutosh-pmishra" /> </p>
+[LinkedIn](https://www.linkedin.com/in/nasar-ali-2b1245216/) · [nasar.ali.py@gmail.com](mailto:nasar.ali.py@gmail.com) · [LeetCode](https://leetcode.com/nasarali1805)
 
-- 🌱 I’m currently working as **Backend Engineer**
+## At work
 
-- 📫 How to reach me: **nasarali1805+ram@gmail.com**
+**[DataNext](https://datanext.co)**: a multi-tenant SaaS where organizations upload audio, video and documents and run AI models on them. I have built file management, AI model management, in-app and email notifications, Stripe billing, and meetings with recording on LiveKit.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/nasar_ali3" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nasar_ali3" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/nasar-ali-2b1245216/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/nasar-ali-2b1245216/" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/user:19901239" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="user:19901239" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/profile.php?id=100022566019622" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/profile.php?id=100022566019622" height="30" width="40" /></a>
-<a href="https://instagram.com/nasar_ali_15/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nasar_ali_15/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/nasarali1805" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="nasarali1805" height="30" width="40" /></a>
-</p>
+**[Nimar](https://nimar.gov.pk)**: a digital asset management platform built as microservices. I work on AI file and document processing pipelines and real-time processing of live TV streams.
 
-<table align="center"><tr><td valign="top" width="25%">
+**Tenderasaan** (Xilan AI): an end-to-end tender platform covering company registration, publishing and bidding. I built the backend and the RAG-based Q&A over tender details. It was also my gold medal capstone.
 
-### Languages
+## Projects
 
-<div align="center">
-       <img src="https://skillicons.dev/icons?i=python,js,cpp&perline=4" /> 
-</div>
-</a>
+| Project | What it does | Built with |
+|---|---|---|
+| [Tajir](https://github.com/nasarali03/Tajir) | Wholesale business management for multiple tenants: stock, billing, customer credit and per-worker permissions | Django REST Framework, PostgreSQL, React |
+| [AI Quiz Platform](https://github.com/nasarali03/crew-ai-quiz-system-backend) | Generates quizzes with AI agents, invites students, scores answers and evaluates video submissions | FastAPI, PostgreSQL, SQLAlchemy, CrewAI |
+| [SQL Agent](https://github.com/nasarali03/sql-agent) | Learning project: an LLM agent that queries a database, taken from unsafe to guardrailed, read-only access | LangChain, SQLAlchemy |
+| [Todo MCP Server](https://github.com/nasarali03/todo-mcp-server) | One todo app exposed as both a REST API and MCP tools for AI agents | FastAPI, FastMCP |
+| [WorkConnect](https://github.com/nasarali03/work-connect) | Backend for connecting users with workers: jobs, chat, complaints and notifications | Node.js, Express, MongoDB |
 
- </td><td valign="top" width="25%">
-       
-### Frameworks  
-<div align="center">  
-       <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,express&perline=4" /> 
-</div>
-</a>
+## Tools I use
 
-</td>
+<img src="https://skillicons.dev/icons?i=py,django,fastapi,flask,nodejs,express,postgres,redis,kafka,mongodb,docker,linux,git,postman&perline=7" alt="Python, Django, FastAPI, Flask, Node.js, Express, PostgreSQL, Redis, Kafka, MongoDB, Docker, Linux, Git, Postman">
 
-<td valign="top" width="25%">
-  
-### Tools
-<div align="center">
-       <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,docker,linux,mongodb,firebase,androidstudio&perline=4" /> 
-</div>
-</a>
-</td>
-</tr></table>
-
-<p align="center">
-  <a href="https://github.com/nasarali03">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=nasarali03&theme=radical&border=7F3FBF&background=0D1117" alt="Nasar Ali's GitHub streak"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/nasarali03">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nasarali03&theme=radical" alt="Nasar Ali's GitHub Contribution"/>
-  </a>
-</p>
-
-<a> 
-    <a href="https://github.com/nasarali03"><img alt="Nasar Ali's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=nasarali03&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <a href="https://github.com/nasarali03"><img alt="Nasar Ali's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=nasarali03&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <br/>
-</a>
-
-![Nasar Ali Graph](https://github-readme-activity-graph.vercel.app/graph?username=nasarali03&custom_title=Nasar%20Ali's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
+Also: Celery, Django Channels, Server-Sent Events, S3 and MinIO, LangChain, CrewAI, FAISS, Qdrant

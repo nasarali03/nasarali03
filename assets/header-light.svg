@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 230" role="img" aria-label="Nasar Ali, Backend and AI Engineer">
+<style>.s{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect x=".5" y=".5" width="839" height="229" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="36" y="98" class="s" font-size="50" font-weight="700" fill="#1f2328">Nasar Ali</text>
+<text x="38" y="135" class="s" font-size="23" fill="#1a7f37">Backend &amp; AI Engineer</text>
+<text x="38" y="166" class="s" font-size="17" fill="#59636e">Islamabad, Pakistan</text>
+<g fill="none" stroke="#d1d9e0" stroke-width="2"><path d="M524 72H596"/><path d="M642 91V143"/><path d="M688 162H732"/></g>
+<circle r="4" fill="#1a7f37"><animateMotion dur="1.6s" begin="-1.6s" repeatCount="indefinite" path="M524 72H596"/></circle><circle r="4" fill="#1a7f37"><animateMotion dur="1.6s" begin="-1.1s" repeatCount="indefinite" path="M642 91V143"/></circle><circle r="4" fill="#1a7f37"><animateMotion dur="1.6s" begin="-0.6s" repeatCount="indefinite" path="M688 162H732"/></circle>
+<rect x="432" y="53" width="92" height="38" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/><text x="478.0" y="77" text-anchor="middle" class="m" font-size="14" fill="#1f2328">request</text><rect x="596" y="53" width="92" height="38" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/><text x="642.0" y="77" text-anchor="middle" class="m" font-size="14" fill="#1f2328">api</text><rect x="596" y="143" width="92" height="38" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/><text x="642.0" y="167" text-anchor="middle" class="m" font-size="14" fill="#1f2328">queue</text><rect x="732" y="143" width="84" height="38" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/><text x="774.0" y="167" text-anchor="middle" class="m" font-size="14" fill="#1f2328">worker</text>
+</svg>
