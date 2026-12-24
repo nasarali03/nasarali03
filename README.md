@@ -25,6 +25,11 @@ I build backends in Python and Django: multi-tenant APIs, background processing,
 | [Todo MCP Server](https://github.com/nasarali03/todo-mcp-server) | One todo app exposed as both a REST API and MCP tools for AI agents | FastAPI, FastMCP |
 | [WorkConnect](https://github.com/nasarali03/work-connect) | Backend for connecting users with workers: jobs, chat, complaints and notifications | Node.js, Express, MongoDB |
 
+## GitHub activity
+
+<a href="https://github.com/nasarali03?tab=repositories"><img height="180" src="https://github-stats-extended.vercel.app/api?username=nasarali03&theme=github_dark&show_icons=true&include_all_commits=true&hide=issues,contribs&hide_rank=true" alt="Nasar Ali's GitHub stats: stars, commits and pull requests"></a>
+<a href="https://github.com/nasarali03?tab=repositories"><img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nasarali03&theme=github_dark&layout=compact&langs_count=6&hide=jupyter%20notebook" alt="Nasar Ali's most used languages"></a>
+
 ## Tools I use
 
 <img src="https://skillicons.dev/icons?i=py,django,fastapi,flask,nodejs,express,postgres,redis,kafka,mongodb,docker,linux,git,postman&perline=7" alt="Python, Django, FastAPI, Flask, Node.js, Express, PostgreSQL, Redis, Kafka, MongoDB, Docker, Linux, Git, Postman">
