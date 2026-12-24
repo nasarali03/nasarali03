@@ -27,8 +27,7 @@ I build backends in Python and Django: multi-tenant APIs, background processing,
 
 ## GitHub activity
 
-<a href="https://github.com/nasarali03?tab=repositories"><img height="180" src="https://github-stats-extended.vercel.app/api?username=nasarali03&theme=github_dark&show_icons=true&include_all_commits=true&hide=issues,contribs&hide_rank=true" alt="Nasar Ali's GitHub stats: stars, commits and pull requests"></a>
-<a href="https://github.com/nasarali03?tab=repositories"><img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nasarali03&theme=github_dark&layout=compact&langs_count=6&hide=jupyter%20notebook" alt="Nasar Ali's most used languages"></a>
+<img src="./assets/stats-dark.svg" width="100%" alt="666 contributions, 488 commits, 14 stars, 10 pull requests and 40 public repositories, with contributions by year and languages">
 
 ## Tools I use
 
